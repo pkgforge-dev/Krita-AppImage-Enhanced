@@ -12,7 +12,7 @@ export ICON=/usr/share/icons/hicolor/256x256/apps/krita.png
 export DESKTOP=/usr/share/applications/org.kde.krita.desktop
 export STARTUPWMCLASS=krita
 export DEPLOY_PYTHON=1
-export USE_HOST_DRIVERS_EXPERIMENTAL=1
+export USE_HOST_DRIVERS=1
 
 # Deploy dependencies
 quick-sharun /usr/bin/krita* \
